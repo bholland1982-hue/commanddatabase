@@ -1,0 +1,1 @@
+COMMAND 17 Database Master: 50+ quotes/mantras per major category, monetization page, social buttons, premium tiers including lifetime.
